@@ -41,12 +41,12 @@ Changelog = "https://github.com/laurent-laporte-pro/deprecated/blob/master/CHANG
 
 [dependency-groups]
 dev = [
-    "coverage[toml]==7.17.0",
+    "coverage[toml]==7.17.5",
     "mypy==2.4.1",
-    "packaging == 26.3",
+    "packaging==26.4",
     "pytest==9.2.0",
     "pytest-cov == 7.1.0",
-    "ruff==0.17.3",
+    "ruff==0.17.6",
 ]
 # Documentation (Sphinx + MyST): `uv sync --group docs`, also used by ReadTheDocs.
 docs = [

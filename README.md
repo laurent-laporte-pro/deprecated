@@ -40,7 +40,7 @@ def some_old_function(x, y):
 some_old_function(1, 2)
 ```
 
-Each call emits a warning located at the calling line:
+A warning points to the calling line when Python's warning filters allow it:
 
 ```text
 example.py:9: DeprecationWarning: Call to deprecated function (or staticmethod) some_old_function. (use new_function) -- Deprecated since version 2.1.0.
@@ -49,6 +49,7 @@ example.py:9: DeprecationWarning: Call to deprecated function (or staticmethod) 
 `@deprecated` can also be used without arguments, and accepts other options:
 `category` (e.g. `FutureWarning` instead of `DeprecationWarning`), `action` (a local warning
 filter, e.g. `"error"`) and `extra_stacklevel` (for wrappers of deprecated functions).
+Use `action="always"` to show the warning on every call.
 
 To deprecate a *parameter* rather than the whole function, use `@deprecated_params`:
 
